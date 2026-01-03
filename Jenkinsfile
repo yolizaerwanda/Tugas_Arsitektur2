@@ -9,7 +9,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                bat 'mvn clean package -DskipTests'
+                bat '"C:\\Windows\\System32\\cmd.exe" /c mvn clean package -DskipTests'
             }
         }
     }
