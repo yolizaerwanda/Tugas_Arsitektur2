@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-with-annotation
+  labels:
+    label-key1: label-value1
+  annotations:
+    annotation-key1: annotation-value
+    annotation-key2: veri long annotation value
+spec:
+  containers:
+      - name: nginx
+        image: nginx
+        ports:
+          - containerPort: 80
